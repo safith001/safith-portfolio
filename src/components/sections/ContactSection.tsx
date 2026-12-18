@@ -283,7 +283,7 @@ export function ContactSection({ className }: { className?: string }) {
 
                 {/* LinkedIn Profile */}
                 <a
-                  href="https://www.linkedin.com/in/mohammed-safith/"
+                  href="https://www.linkedin.com/in/mohammed-sarook-mohammed-safith-23aa30247/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2.5 p-3 rounded-xl bg-[var(--bg-secondary)] hover:bg-[var(--bg-card-hover)] text-[var(--text-primary)] border border-[var(--border-card)] transition-all duration-200 group"

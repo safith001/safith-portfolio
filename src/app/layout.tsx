@@ -4,10 +4,39 @@ import { Footer } from '@/components/layout/Footer';
 import { ScrollToTop } from '@/components/layout/ScrollToTop';
 import { LanguageProvider } from '@/context/LanguageContext';
 
+const SITE_URL = 'https://www.safith.website';
+const SITE_TITLE = 'Mohammed Safith | Portfolio & Engineering Showcase';
+const SITE_DESCRIPTION =
+  'Portfolio of Mohammed Sarook Mohammed Safith: B.IT Graduate, Project Engineer & Full-Stack Developer based in Sri Lanka.';
+
 export const metadata: Metadata = {
-  title: 'Mohammed Safith | Portfolio & Engineering Showcase',
-  description:
-    'Portfolio of Mohammed Sarook Mohammed Safith: B.IT Graduate, Project Engineer & Full-Stack Developer based in Sri Lanka.',
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    url: SITE_URL,
+    siteName: 'Mohammed Safith',
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Mohammed Safith: B.IT Graduate, Project Engineer & Full-Stack Developer',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ['/og-image.png'],
+  },
 };
 
 export default function RootLayout({
