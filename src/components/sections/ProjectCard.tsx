@@ -15,7 +15,7 @@ interface ProjectCardProps {
  *
  * Socratic Architecture Note for Interview Defence:
  * This component showcases both the user-facing product (title, features, tech stack)
- * and the engineer-facing architectural reasoning (Interview Defense drawer).
+ * and the architectural reasoning (Architecture Notes drawer).
  * Recruiter & Hiring Managers can inspect WHY specific technologies and patterns
  * were selected over alternatives.
  */
@@ -119,7 +119,7 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
         </div>
       </div>
 
-      {/* Bottom Actions & Interview Defense Drawer */}
+      {/* Bottom Actions & Architecture Notes Drawer */}
       <div className="space-y-3 pt-4 border-t border-[var(--border-card)]">
         {/* Primary Action Buttons: Repository & Live Demo */}
         <div className="flex flex-wrap items-center gap-2.5">
@@ -149,7 +149,7 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
           )}
         </div>
 
-        {/* Interview Defense Accordion Toggle */}
+        {/* Architecture Notes Accordion Toggle */}
         {project.interviewDefenseNotes && (
           <div className="pt-1">
             <button
@@ -162,11 +162,11 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
                   : 'bg-[var(--bg-secondary)] text-[var(--text-muted)] hover:text-[var(--text-primary)] border border-transparent'
               )}
               aria-expanded={showDefense}
-              aria-label={`Toggle interview defense architecture notes for ${project.title}`}
+              aria-label={`Toggle architecture notes for ${project.title}`}
             >
               <span className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-[var(--accent-primary)]" />
-                <span className="font-semibold">Interview Defense & Architecture</span>
+                <span className="font-semibold">Architecture & Trade-offs</span>
               </span>
               <ChevronDown
                 className={cn('w-3.5 h-3.5 transition-transform duration-200', showDefense && 'rotate-180')}

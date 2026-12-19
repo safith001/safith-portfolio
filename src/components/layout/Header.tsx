@@ -18,9 +18,9 @@ export function Header() {
 
   const navItems = [
     { label: t.nav.about, href: '#about' },
+    { label: t.nav.timeline, href: '#timeline' },
     { label: t.nav.projects, href: '#projects' },
     { label: t.nav.skills, href: '#skills' },
-    { label: t.nav.timeline, href: '#timeline' },
     { label: t.nav.credentials, href: '#certifications' },
     { label: t.nav.contact, href: '#contact' },
   ];
@@ -82,14 +82,14 @@ export function Header() {
             <LanguageToggle />
             <ThemeToggle />
 
-            {/* Direct Verified CV Download CTA */}
+            {/* Direct CV Download CTA */}
             <a
               href="/cv/Mohammed_Safith_CV.pdf"
               download="Mohammed_Safith_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 ms-1 px-4 py-2 rounded-xl text-sm font-semibold bg-[var(--accent-primary)] hover:opacity-90 text-white shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer"
-              title="Download Mohammed Safith's Verified Curriculum Vitae (PDF)"
+              title="Download Mohammed Safith's Curriculum Vitae (PDF)"
             >
               <FileDown className="w-4 h-4" />
               <span>{t.nav.resume}</span>

@@ -1,32 +1,19 @@
 import { TimelineEntry } from '@/types';
 
 /**
- * Static Data Store: Mohammed Safith's Verified Career & Academic Timeline
+ * Static Data Store: Mohammed Safith's Career & Academic Timeline
  *
- * ✅ Accuracy Verified Against: Mohammed_Safith_Standard_Referral_CV_Clean.pdf
+ * Source: Mohammed_Safith_Standard_Referral_CV_Clean.pdf
  * - Jan 2021 - 2022       : NVQ Level 4 Web Development (VTA Kinniya, Sri Lanka)
  * - Sep 2022 - Dec 2022   : Web Developer Intern (Xgen Groups, Colombo, Sri Lanka)
  * - May 2023 - June 2026  : B.IT (Honours) City University Malaysia (CGPA 3.47/4.00)
  * - Jan 2026 - July 2026  : Project Engineer Intern (Guildford Integrated Systems Sdn. Bhd.)
- * - 2025 - Present        : Independent Full-Stack & Cross-Platform Projects
+ * - 2025 - Present        : Independent Development Projects
  *
  * Contact Email (CV):     safithmuslim@gmail.com
  * Contact Email (Public): safithscientist@gmail.com
  */
 export const TIMELINE: TimelineEntry[] = [
-  {
-    period: '2025 - Present',
-    title: 'Full-Stack & Cross-Platform Software Engineering',
-    institution: 'Independent Projects & Open Source',
-    location: 'Sri Lanka 🇱🇰',
-    type: 'Project Milestone',
-    highlights: [
-      'Architected and deployed PeerConnect: campus peer collaboration platform (Next.js 16 + Firebase Auth + Cloud Firestore) live on Vercel.',
-      'Built Daily Books: offline-first Tamil Islamic literature mobile app using Capacitor, Android SDK, and Node.js/Express REST API backend.',
-      'Engineered MedExpense finance tracker with SQLite offline ledger, Google Apps Script webhook cloud sync, and Gemini 2.5 AI financial mentoring.',
-      'Developed Flight Bot: Python Telegram bot for real-time flight price tracking and automated deal alerts.',
-    ],
-  },
   {
     period: 'January 2026 - July 2026',
     title: 'Project Engineer Intern',
@@ -44,6 +31,19 @@ export const TIMELINE: TimelineEntry[] = [
       'Supported on-site field commissioning at live LRT3 station facilities adhering to PPE safety standards (hard hat, vest), performing hardware troubleshooting, cabling, and display controller normalization.',
     ],
     credentialFile: '/cv/Mohammed_Safith_CV.pdf',
+  },
+  {
+    period: '2025 - Present',
+    title: 'Development Projects',
+    institution: 'Independent Projects & Open Source',
+    location: 'Sri Lanka 🇱🇰',
+    type: 'Project Milestone',
+    highlights: [
+      'Architected and deployed PeerConnect: campus peer collaboration platform (Next.js 16 + Firebase Auth + Cloud Firestore) live on Vercel.',
+      'Built Daily Books: offline-first Tamil Islamic literature mobile app using Capacitor, Android SDK, and Node.js/Express REST API backend.',
+      'Engineered MedExpense finance tracker with SQLite offline ledger, Google Apps Script webhook cloud sync, and Gemini 2.5 AI financial mentoring.',
+      'Developed Flight Bot: Python Telegram bot for real-time flight price tracking and automated deal alerts.',
+    ],
   },
   {
     period: 'May 2023 - June 2026',
@@ -78,7 +78,7 @@ export const TIMELINE: TimelineEntry[] = [
     location: 'Kinniya, Sri Lanka 🇱🇰',
     type: 'Education',
     highlights: [
-      'Mastered core web fundamentals: Semantic HTML5, CSS3 layouts, JavaScript programming, and basic relational database design.',
+      'Studied core web fundamentals: Semantic HTML5, CSS3 layouts, JavaScript programming, and basic relational database design.',
       'Built interactive responsive websites and gained hands-on experience in client-server architecture.',
       'Earned National Vocational Qualification (NVQ Level 4) accreditation in Web Development from the Vocational Training Authority of Sri Lanka.',
     ],

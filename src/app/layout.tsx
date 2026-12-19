@@ -5,9 +5,9 @@ import { ScrollToTop } from '@/components/layout/ScrollToTop';
 import { LanguageProvider } from '@/context/LanguageContext';
 
 const SITE_URL = 'https://www.safith.website';
-const SITE_TITLE = 'Mohammed Safith | Portfolio & Engineering Showcase';
+const SITE_TITLE = 'Mohammed Safith | QA Engineer | B.IT Graduate';
 const SITE_DESCRIPTION =
-  'Portfolio of Mohammed Sarook Mohammed Safith: B.IT Graduate, Project Engineer & Full-Stack Developer based in Sri Lanka.';
+  'Portfolio of Mohammed Sarook Mohammed Safith: B.IT Graduate with a QA (primary) + Development focus and a Guildford FAT/SAT internship, based in Sri Lanka.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Mohammed Safith: B.IT Graduate, Project Engineer & Full-Stack Developer',
+        alt: 'Mohammed Safith: QA Engineer | B.IT Graduate. QA (primary) + Development',
       },
     ],
   },

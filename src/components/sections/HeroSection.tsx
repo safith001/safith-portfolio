@@ -2,19 +2,12 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { ArrowRight, FileDown, Mail, Sparkles } from 'lucide-react';
-import { TypedText } from '@/components/ui/TypedText';
+import { ArrowRight, FileDown, Mail } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
-
-const ROLES = [
-  'Junior Full-Stack Developer',
-  'QA & Test Automation Enthusiast',
-  'IT Operations Specialist',
-];
 
 /**
  * Flagship Hero & Executive About Section
- * Highlights Mohammed Safith's branding, verified degree credentials, and role focus.
+ * Highlights Mohammed Safith's QA focus, degree and Guildford internship.
  */
 export function HeroSection() {
   const { t } = useLanguage();
@@ -50,29 +43,23 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* Persona Pill */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase bg-[var(--badge-bg)] text-[var(--badge-text)] border border-[var(--border-card)] mb-4 shadow-sm">
-          <Sparkles className="w-3.5 h-3.5 text-[var(--accent-primary)]" />
-          <span>{t.hero.badge}</span>
-        </div>
-
         {/* Formal Name */}
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[var(--text-primary)] mb-3">
           {t.hero.title}
         </h1>
 
-        {/* Dynamic Self-Typing Headline */}
-        <div className="min-h-[36px] sm:min-h-[44px] flex items-center justify-center text-xl sm:text-2xl font-bold text-[var(--accent-primary)] mb-6">
-          <TypedText strings={ROLES} />
-        </div>
+        {/* Headline */}
+        <p className="flex items-center justify-center text-xl sm:text-2xl font-bold text-[var(--accent-primary)] mb-6">
+          {t.hero.headline}
+        </p>
 
         {/* Executive Summary & Narrative (Integrated Directly in Hero) */}
         <div className="w-full p-6 sm:p-8 rounded-3xl border border-[var(--border-card)] bg-[var(--bg-card)] backdrop-blur-xl mb-10 shadow-sm space-y-4 text-start sm:text-center text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
           <p>
-            I am an Information Technology graduate (<strong className="text-[var(--text-primary)] font-semibold">{t.hero.bioDegree}</strong>) from {t.hero.bioUniversity} with a dual focus on <strong className="text-[var(--text-primary)] font-semibold">{t.hero.bioFocus}</strong>.
+            {t.hero.bioExperience}
           </p>
           <p>
-            {t.hero.bioExperience}
+            I am an Information Technology graduate (<strong className="text-[var(--text-primary)] font-semibold">{t.hero.bioDegree}</strong>) from {t.hero.bioUniversity} with a focus on <strong className="text-[var(--text-primary)] font-semibold">{t.hero.bioFocus}</strong>.
           </p>
           <p>
             {t.hero.bioClosing}
@@ -95,7 +82,7 @@ export function HeroSection() {
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-bold border border-[var(--border-card)] bg-[var(--bg-card)] hover:bg-[var(--bg-card-hover)] text-[var(--text-primary)] shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer text-sm sm:text-base"
-            title="Download Verified Resume"
+            title="Download Resume"
           >
             <FileDown className="w-4 h-4 text-[var(--accent-primary)]" />
             <span>{t.hero.ctaResume}</span>

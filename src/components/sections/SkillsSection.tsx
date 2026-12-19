@@ -68,28 +68,28 @@ function getDomainIcon(iconName: string): React.ComponentType<{ className?: stri
 }
 
 /**
- * Style mapping for the 3 transparent proficiency tiers
+ * Style mapping for the 3 skill labels: Studied, Used in projects, Internship experience
  */
 function getTierBadgeStyle(tier: ProficiencyLevel) {
   switch (tier) {
-    case 'Industrial Internship':
+    case 'Internship experience':
       return {
         badgeClass: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
         icon: Briefcase,
-        label: 'Industrial Internship',
+        label: 'Internship experience',
       };
-    case 'Applied in Projects':
+    case 'Used in projects':
       return {
         badgeClass: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
         icon: FolderGit2,
-        label: 'Applied in Projects',
+        label: 'Used in projects',
       };
-    case 'Core Foundation':
+    case 'Studied':
     default:
       return {
         badgeClass: 'bg-indigo-500/15 text-indigo-300 border-indigo-500/30',
         icon: GraduationCap,
-        label: 'Core Foundation',
+        label: 'Studied',
       };
   }
 }
@@ -97,12 +97,10 @@ function getTierBadgeStyle(tier: ProficiencyLevel) {
 /**
  * SkillsSection Component
  *
- * Senior Engineering Architecture:
- * Grouped into 5 executive Domain Hub Cards rather than 37 unorganized boxes.
- * Replaces deceptive percentage sliders with 100% defensible contextual evidence:
- * - Core Foundation (B.IT Degree & Algorithms)
- * - Applied in Projects (Active GitHub Codebases)
- * - Industrial Internship (Guildford Malaysia on-site transit verification)
+ * Skills are grouped into 5 domain cards (QA first) and labelled by where they were used:
+ * - Studied (B.IT degree)
+ * - Used in projects (GitHub projects)
+ * - Internship experience (Guildford Malaysia)
  */
 export function SkillsSection({ className }: { className?: string }) {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
@@ -141,16 +139,15 @@ export function SkillsSection({ className }: { className?: string }) {
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[var(--badge-bg)] text-[var(--accent-primary)] border border-[var(--accent-primary)]/20 mb-4 shadow-sm">
             <Layers className="w-3.5 h-3.5" />
-            <span>Verified Technical Capabilities</span>
+            <span>Technical Skills</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight">
-            Engineering Domains & Core Skills
+            Skills by Domain
           </h2>
 
           <p className="mt-4 text-base sm:text-lg text-[var(--text-muted)] leading-relaxed">
-            Organized by verifiable engineering domains. No arbitrary percentage bars: every skill is
-            grounded in university coursework, live open-source repositories, or industrial transit testing.
+            Each skill is labelled by where I used it: Studied, Used in projects, or Internship experience.
           </p>
         </div>
 
@@ -232,7 +229,7 @@ export function SkillsSection({ className }: { className?: string }) {
                             isTransitQA ? 'text-emerald-400' : 'text-[var(--text-muted)]'
                           )}
                         >
-                          {domainSkills.length} Verified Competencies
+                          {domainSkills.length} skills
                         </span>
                       </div>
                     </div>
@@ -254,7 +251,7 @@ export function SkillsSection({ className }: { className?: string }) {
                           key={skill.name}
                           className="group/item flex flex-col justify-between p-4 rounded-2xl bg-[var(--bg-secondary)]/60 border border-[var(--border-card)] hover:border-[var(--border-card-hover)] transition-all duration-200"
                         >
-                          <div className="flex items-start justify-between gap-2 mb-2">
+                          <div className="flex flex-wrap items-start justify-between gap-2 mb-2">
                             <div className="flex items-center gap-2.5">
                               <div className="w-8 h-8 rounded-xl bg-[var(--badge-bg)] text-[var(--accent-primary)] flex items-center justify-center shrink-0">
                                 <SkillIcon className="w-4 h-4" />
@@ -287,62 +284,6 @@ export function SkillsSection({ className }: { className?: string }) {
               </div>
             );
           })}
-        </div>
-
-        {/* Transparent Capability Standard Callout */}
-        <div className="mt-14 max-w-4xl mx-auto p-6 sm:p-8 rounded-3xl border border-[var(--border-card)] bg-[var(--bg-card)] backdrop-blur-xl shadow-sm">
-          <div className="flex flex-col sm:flex-row items-start gap-5">
-            <div className="w-12 h-12 rounded-2xl bg-[var(--badge-bg)] text-[var(--accent-primary)] flex items-center justify-center shrink-0 shadow-inner">
-              <ShieldCheck className="w-6 h-6" />
-            </div>
-
-            <div className="space-y-3">
-              <div>
-                <h3 className="text-base sm:text-lg font-bold text-[var(--text-primary)]">
-                  The Honest Engineering Proficiency Standard
-                </h3>
-                <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1 leading-relaxed">
-                  Senior engineering managers prefer verified evidence over subjective skill bars (e.g. &quot;90% Java&quot;).
-                  Every tool on this portfolio is classified based on where it was actually delivered:
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-2">
-                {/* Tier 1 */}
-                <div className="p-3.5 rounded-2xl bg-[var(--bg-secondary)] border border-[var(--border-card)]">
-                  <div className="flex items-center gap-2 mb-1.5 text-indigo-400 font-semibold text-xs">
-                    <GraduationCap className="w-4 h-4" />
-                    <span>Core Foundation</span>
-                  </div>
-                  <p className="text-[11px] text-[var(--text-muted)] leading-relaxed">
-                    Mastered through 3 years of Bachelor of Information Technology coursework, OOP labs, and algorithmic theory.
-                  </p>
-                </div>
-
-                {/* Tier 2 */}
-                <div className="p-3.5 rounded-2xl bg-[var(--bg-secondary)] border border-[var(--border-card)]">
-                  <div className="flex items-center gap-2 mb-1.5 text-amber-400 font-semibold text-xs">
-                    <FolderGit2 className="w-4 h-4" />
-                    <span>Applied in Projects</span>
-                  </div>
-                  <p className="text-[11px] text-[var(--text-muted)] leading-relaxed">
-                    Directly implemented in 5 full-stack and mobile GitHub repositories with working APIs, state, and databases.
-                  </p>
-                </div>
-
-                {/* Tier 3 */}
-                <div className="p-3.5 rounded-2xl bg-[var(--bg-secondary)] border border-[var(--border-card)]">
-                  <div className="flex items-center gap-2 mb-1.5 text-emerald-400 font-semibold text-xs">
-                    <Briefcase className="w-4 h-4" />
-                    <span>Industrial Internship</span>
-                  </div>
-                  <p className="text-[11px] text-[var(--text-muted)] leading-relaxed">
-                    Executed on physical test benches and acceptance protocols during transit systems engineering at Guildford Malaysia.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>

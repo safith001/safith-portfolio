@@ -32,8 +32,8 @@ interface FormErrors {
 }
 
 const INQUIRY_TYPES = [
-  'Full-Time Engineering Role',
-  'QA Automation Opportunity',
+  'QA / Software Testing Role',
+  'Full-Time Development Role',
   'Freelance / Project Collaboration',
   'Technical Discussion',
   'General Inquiry',
@@ -181,10 +181,10 @@ export function ContactSection({ className }: { className?: string }) {
                 </span>
               </div>
               <h3 className="text-lg font-bold text-[var(--text-primary)] mb-2">
-                Ready for Full-Stack & QA Engineering
+                Ready for QA / Software Testing roles
               </h3>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed mb-4">
-                Available for full-time engineering positions, contract roles, and technical collaborations.
+                Available for QA / Software Testing roles, development roles, contract work, and technical collaborations.
               </p>
 
               <div className="space-y-2.5 pt-3 border-t border-[var(--border-card)] text-xs text-[var(--text-secondary)]">
@@ -206,7 +206,6 @@ export function ContactSection({ className }: { className?: string }) {
                   <Mail className="w-4 h-4 text-[var(--accent-primary)]" />
                   <span className="text-xs font-semibold text-[var(--text-primary)]">Direct Email</span>
                 </div>
-                <span className="text-[11px] font-mono text-[var(--text-muted)]">Verified</span>
               </div>
 
               <div className="p-3 rounded-xl bg-[var(--bg-secondary)] border border-[var(--border-card)] mb-3 flex items-center justify-between gap-2">
@@ -311,7 +310,7 @@ export function ContactSection({ className }: { className?: string }) {
                   <ExternalLink className="w-3 h-3 opacity-60 group-hover:opacity-100 transition-opacity" />
                 </a>
 
-                {/* Verified Fiverr Profile */}
+                {/* Fiverr Profile */}
                 <a
                   href="https://www.fiverr.com/users/mohammedsafith/"
                   target="_blank"

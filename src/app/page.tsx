@@ -24,16 +24,16 @@ export default function HomePage() {
         {/* Section Anchors for Navigation Verification */}
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 pb-20">
 
-          {/* Flagship Projects Section */}
-          <ProjectsSection />
-
-          {/* Technical Capabilities & Engineering Skills Section */}
-          <SkillsSection />
-
-          {/* Career & Academic Timeline Section */}
+          {/* Experience first: Guildford QA internship, then education */}
           <TimelineSection />
 
-          {/* Verified Credentials & Certifications Showcase */}
+          {/* Projects: To-Do API test project first, then development projects */}
+          <ProjectsSection />
+
+          {/* Skills Section */}
+          <SkillsSection />
+
+          {/* Credentials & Certifications Showcase */}
           <CertificationsSection />
 
           {/* Interactive Contact & Collaboration Section */}

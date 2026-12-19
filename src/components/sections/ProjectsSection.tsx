@@ -49,23 +49,23 @@ export function ProjectsSection({ className }: { className?: string }) {
     <section
       id="projects"
       className={cn('py-16 sm:py-20 scroll-mt-20', className)}
-      aria-label="Featured Engineering Projects"
+      aria-label="Projects"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading & Subtitle */}
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[var(--badge-bg)] text-[var(--accent-primary)] border border-[var(--accent-primary)]/20 mb-4 shadow-sm">
             <Code2 className="w-3.5 h-3.5" />
-            <span>Verified Codebases</span>
+            <span>GitHub Projects</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight">
-            Featured Engineering Projects
+            Projects
           </h2>
 
           <p className="mt-4 text-base sm:text-lg text-[var(--text-muted)] leading-relaxed">
-            Full-stack architectures, offline-first mobile solutions, and automated background bots,
-            each backed by real test suites, clean commits, and interview-defensible tradeoffs.
+            Starting with a QA project that tests a REST API, followed by development projects:
+            a web platform, mobile apps, and an automation bot.
           </p>
         </div>
 

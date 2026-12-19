@@ -15,7 +15,7 @@ export interface TranslationDictionary {
     resume: string;
   };
   hero: {
-    badge: string;
+    headline: string;
     statusAvailable: string;
     title: string;
     bioDegree: string;
@@ -73,22 +73,22 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       resume: 'Resume',
     },
     hero: {
-      badge: 'SAFITH THE VIBE CODER 😂',
+      headline: 'QA Engineer | B.IT Graduate',
       statusAvailable: 'Open to Roles',
       title: 'Mohammed Sarook Mohammed Safith',
       bioDegree: 'B.IT Honours, Second Class Upper, CGPA 3.47',
       bioUniversity: 'City University Malaysia',
-      bioFocus: 'Full-Stack Software Engineering and Quality Assurance (QA)',
+      bioFocus: 'QA (primary) + Development',
       bioExperience: 'As a Project Engineer Intern at Guildford Integrated Systems, I executed Factory and Site Acceptance Testing (FAT/SAT) and server verification for public transit infrastructure, including the RTS Link (Johor Bahru - Singapore) and LRT3 Shah Alam Line.',
-      bioClosing: 'Whether building web apps or testing transit hardware, my goal is simple: understand how the system works behind the scenes, make sure it does not break, and write code I can truly explain.',
+      bioClosing: 'Whether testing transit hardware or building web apps, my goal is simple: understand how the system works behind the scenes, make sure it does not break, and write code I can truly explain.',
       ctaProjects: 'Explore Projects',
-      ctaResume: 'Download Verified CV',
+      ctaResume: 'Download CV',
       ctaContact: 'Contact Me',
     },
     contact: {
       badge: 'Get in Touch',
-      heading: 'Let us Build Something Defensible',
-      subtitle: 'Open for full-time Software Engineering roles, QA automation opportunities, and technical consulting across Sri Lanka, Malaysia, and worldwide remote teams.',
+      heading: 'Let us Work Together',
+      subtitle: 'Open for QA / Software Testing roles, development roles, and technical consulting across Sri Lanka, Malaysia, and worldwide remote teams.',
       statusAvailable: 'Sri Lanka GMT+5:30 • Open to Remote & Relocation',
       chatWhatsapp: 'Chat on WhatsApp Business',
       copyEmail: 'Copy Email Address',
@@ -109,7 +109,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       formError: 'Please check your inputs and try again.',
     },
     footer: {
-      tagline: 'Defensible engineering: tested, documented, and built to last.',
+      tagline: 'QA (primary) + Development. Tested and documented.',
       rights: 'All rights reserved.',
       blessing: '🌙 JazakAllahu Khayran',
     },
@@ -126,12 +126,12 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       resume: 'விவரக்குறிப்பு',
     },
     hero: {
-      badge: 'ஸாபித் - வைப் கோடர் 😂',
+      headline: 'QA பொறியாளர் | B.IT பட்டதாரி',
       statusAvailable: 'பணிகளுக்கு தயார்',
       title: 'முகம்மது சாரூக் முகம்மது ஸாபித்',
       bioDegree: 'B.IT ஹானர்ஸ், இரண்டாம் வகுப்பு மேல் பிரிவு, CGPA 3.47',
       bioUniversity: 'சிட்டி பல்கலைக்கழகம் மலேசியா',
-      bioFocus: 'முழு-அடுக்கு மென்பொருள் பொறியியல் மற்றும் தர உத்தரவாதம் (QA)',
+      bioFocus: 'தர உத்தரவாதம் QA (முதன்மை) + மென்பொருள் உருவாக்கம்',
       bioExperience: 'கில்ட்போர்ட் இன்டெக்ரேட்டட் சிஸ்டம்ஸ் நிறுவனத்தில் திட்டப் பொறியாளர் பயிற்சியாளராக, மலேசியாவின் RTS லிங்க் மற்றும் LRT3 ரயில் போக்குவரத்துத் திட்டங்களுக்கான ஏற்புச் சோதனைகளை (FAT/SAT) மேற்கொண்டேன்.',
       bioClosing: 'இணையதளங்களை உருவாக்குவது முதல் போக்குவரத்து வன்பொருளைச் சோதிப்பது வரை எனது நோக்கம் ஒன்றுதான்: கணினி எவ்வாறு செயல்படுகிறது என்பதைப் புரிந்து கொண்டு, பிழையின்றி இயங்குவதை உறுதி செய்தல்.',
       ctaProjects: 'திட்டங்களைக் காண்க',
@@ -141,7 +141,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     contact: {
       badge: 'தொடர்பு கொள்ள',
       heading: 'புதிய திட்டங்களை உருவாக்குவோம்',
-      subtitle: 'முழுநேர மென்பொருள் பொறியியல் பணிகள் மற்றும் உலகளாவிய தொலைதூரப் பணிகளுக்கு நான் தயாராக உள்ளேன்.',
+      subtitle: 'QA / மென்பொருள் சோதனைப் பணிகள், மென்பொருள் உருவாக்கப் பணிகள் மற்றும் உலகளாவிய தொலைதூரப் பணிகளுக்கு நான் தயாராக உள்ளேன்.',
       statusAvailable: 'இலங்கை GMT+5:30 • தொலைதூரப் பணிக்கு தயார்',
       chatWhatsapp: 'வாட்ஸ்அப் மூலம் பேசுக',
       copyEmail: 'மின்னஞ்சலை நகலெடு',
@@ -162,7 +162,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       formError: 'தயவுசெய்து விவரங்களைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.',
     },
     footer: {
-      tagline: 'நம்பகமான பொறியியல்: சோதிக்கப்பட்டது, ஆவணப்படுத்தப்பட்டது.',
+      tagline: 'QA (முதன்மை) + மென்பொருள் உருவாக்கம். சோதிக்கப்பட்டது, ஆவணப்படுத்தப்பட்டது.',
       rights: 'அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.',
       blessing: '🌙 ஜஸாக்கல்லாஹு கைரன்',
     },
@@ -179,12 +179,12 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       resume: 'سی وی',
     },
     hero: {
-      badge: 'ثافث - وائب کوڈر 😂',
+      headline: 'کیو اے انجینئر | بی آئی ٹی گریجویٹ',
       statusAvailable: 'ملازمت کے لیے دستیاب',
       title: 'محمد ساروک محمد ثافث',
       bioDegree: 'بی آئی ٹی آنرز، سیکنڈ کلاس اپر، CGPA 3.47',
       bioUniversity: 'سٹی یونیورسٹی ملائیشیا',
-      bioFocus: 'فل اسٹیک سافٹ ویئر انجینئرنگ اور کوالٹی اشورینس (QA)',
+      bioFocus: 'کوالٹی اشورینس QA (بنیادی) + ڈویلپمنٹ',
       bioExperience: 'گلڈفورڈ انٹیگریٹڈ سسٹمز میں بطور پروجیکٹ انجینئر انٹرن، میں نے ملائیشیا کے آر ٹی ایس لنک اور ایل آر ٹی 3 پبلک ٹرانزٹ کے لیے سائٹ ایکسیپٹنس ٹیسٹنگ (FAT/SAT) کی خدمات انجام دیں۔',
       bioClosing: 'خواہ ویب ایپس بنانا ہو یا ٹرانزٹ ہارڈویئر کی جانچ، میرا مقصد آسان ہے: سسٹم کے اندرونی طریقہ کار کو سمجھنا اور قابل اعتماد کوڈ لکھنا۔',
       ctaProjects: 'منصوبے دیکھیں',
@@ -194,7 +194,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     contact: {
       badge: 'رابطہ قائم کریں',
       heading: 'آئیے مل کر کچھ نیا بنائیں',
-      subtitle: 'فل ٹائم سافٹ ویئر انجینئرنگ، کوالٹی اشورینس، اور بین الاقوامی ریموٹ ملازمتوں کے لیے دستیاب ہوں۔',
+      subtitle: 'کوالٹی اشورینس / سافٹ ویئر ٹیسٹنگ، ڈویلپمنٹ، اور بین الاقوامی ریموٹ ملازمتوں کے لیے دستیاب ہوں۔',
       statusAvailable: 'سری لنکا GMT+5:30 • ریموٹ کام کے لیے دستیاب',
       chatWhatsapp: 'واٹس ایپ پر رابطہ کریں',
       copyEmail: 'ای میل کاپی کریں',
@@ -215,7 +215,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       formError: 'برائے مہربانی معلومات درست درج کریں۔',
     },
     footer: {
-      tagline: 'پائیدار انجینئرنگ: جانچی گئی اور دستاویز شدہ۔',
+      tagline: 'QA (بنیادی) + ڈویلپمنٹ۔ جانچی گئی اور دستاویز شدہ۔',
       rights: 'جملہ حقوق محفوظ ہیں۔',
       blessing: '🌙 جزاک اللہ خیراً',
     },

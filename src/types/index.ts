@@ -29,7 +29,7 @@ export interface Project {
   slug: string;
   title: string;
   subtitle: string;
-  category: 'Full-Stack Web' | 'Mobile / Cross-Platform' | 'QA & Backend' | 'Automation & AI';
+  category: 'QA & API Testing' | 'Development';
   featured: boolean;
   status: 'Live on Vercel' | 'Play Store Bundle' | 'Production Ready' | 'Testing Suite' | 'Active';
   statusColor: 'emerald' | 'indigo' | 'amber' | 'blue' | 'sky';
@@ -58,7 +58,7 @@ export type SkillCategory =
   | 'Databases & Tools'
   | 'QA & Transit Systems';
 
-export type ProficiencyLevel = 'Core Foundation' | 'Applied in Projects' | 'Industrial Internship';
+export type ProficiencyLevel = 'Studied' | 'Used in projects' | 'Internship experience';
 
 export interface SkillItem {
   name: string;
@@ -82,7 +82,7 @@ export interface TimelineEntry {
 }
 
 /**
- * Verified Certification & Award Interface
+ * Certification & Award Interface
  */
 export type CertificationCategory = 
   | 'Coding & Algorithms'

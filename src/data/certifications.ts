@@ -1,7 +1,7 @@
 import { Certification } from '@/types';
 
 /**
- * Static Data Store: Mohammed Safith's Verified Certifications, Awards & Credentials
+ * Static Data Store: Mohammed Safith's Certifications, Awards & Credentials
  *
  * Grounded in official physical certificates, government agency statements (ICTA, Dept of Exams),
  * university challenge certificates (DSA / MDEC), and executive director recommendations.

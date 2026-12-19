@@ -89,26 +89,26 @@ export function CertificationsSection() {
   };
 
   return (
-    <section id="certifications" className="scroll-mt-24 space-y-8" aria-label="Verified Certifications and Honors">
+    <section id="certifications" className="scroll-mt-24 space-y-8" aria-label="Certifications and Honors">
       {/* Section Header */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[var(--border-card)] pb-6">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--accent-primary)]/10 text-[var(--accent-primary)] border border-[var(--accent-primary)]/20 mb-3">
             <ShieldCheck className="w-3.5 h-3.5" />
-            <span>Verified Credentials</span>
+            <span>Credentials</span>
           </div>
           <h2 className="text-3xl font-extrabold tracking-tight text-[var(--text-primary)]">
             Certifications, Honors & Leadership
           </h2>
           <p className="text-sm text-[var(--text-muted)] mt-1 max-w-2xl">
-            Official proof of technical workshops, competitive hackathon challenges, executive industry letters, and community leadership tenure.
+            Certificates and letters from technical workshops, hackathons, industry and community leadership.
           </p>
         </div>
 
         {/* Total Count Badge */}
         <div className="hidden md:flex items-center gap-2 px-4 py-2 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-card)] text-xs font-semibold text-[var(--text-muted)]">
           <Award className="w-4 h-4 text-[var(--accent-primary)]" />
-          <span>{CERTIFICATIONS.length} Official Credentials</span>
+          <span>{CERTIFICATIONS.length} Credentials</span>
         </div>
       </div>
 

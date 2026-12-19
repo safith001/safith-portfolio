@@ -104,7 +104,7 @@ export function MobileNav({ isOpen, onClose, navItems }: MobileNavProps) {
             className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold bg-[var(--accent-primary)] hover:opacity-90 text-white shadow-lg transition-all"
           >
             <FileDown className="w-4 h-4" />
-            <span>Download Verified CV</span>
+            <span>Download CV</span>
           </a>
 
           {/* Controls row: Theme & Language */}
@@ -117,7 +117,7 @@ export function MobileNav({ isOpen, onClose, navItems }: MobileNavProps) {
           <div className="pt-2 text-center">
             <span className="inline-flex items-center gap-1.5 text-xs text-[var(--text-muted)]">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              Available for Junior Dev & QA Roles
+              Available for QA / Software Testing Roles
             </span>
           </div>
         </div>

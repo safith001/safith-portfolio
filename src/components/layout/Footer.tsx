@@ -27,7 +27,7 @@ function FiverrIcon({ className }: { className?: string }) {
 }
 
 /**
- * Footer Social Links: verified against CV, GitHub README & Freelance Accounts
+ * Footer Social Links: checked against CV, GitHub README & Freelance Accounts
  *
  * Public email:   safithscientist@gmail.com (GitHub README)
  * CV email:       safithmuslim@gmail.com    (professional CV)
@@ -83,20 +83,20 @@ const NAV_SECTIONS = [
     title: 'Navigate',
     links: [
       { label: 'Home', href: '#hero' },
+      { label: 'Timeline', href: '#timeline' },
       { label: 'Projects', href: '#projects' },
       { label: 'Skills', href: '#skills' },
-      { label: 'Timeline', href: '#timeline' },
       { label: 'Contact', href: '#contact' },
     ],
   },
   {
     title: 'Projects',
     links: [
+      { label: 'To-Do List API (QA)', href: 'https://github.com/safith001/to-do-list', external: true },
       { label: 'PeerConnect', href: 'https://github.com/safith001/peer-connect-node', external: true },
       { label: 'Daily Books', href: 'https://github.com/safith001/-tamil-islamic-books', external: true },
       { label: 'MedExpense', href: 'https://github.com/safith001/expense-tracker', external: true },
       { label: 'Flight Bot', href: 'https://github.com/safith001/flight-bot', external: true },
-      { label: 'To-Do List API', href: 'https://github.com/safith001/to-do-list', external: true },
     ],
   },
 ] as const;
@@ -130,7 +130,7 @@ export function Footer({ className }: { className?: string }) {
               </span>
               <div>
                 <div className="font-bold text-[var(--text-primary)] leading-tight">Mohammed Safith</div>
-                <div className="text-xs text-[var(--text-muted)]">Project Engineer & Developer</div>
+                <div className="text-xs text-[var(--text-muted)]">QA (primary) + Development</div>
               </div>
             </div>
 

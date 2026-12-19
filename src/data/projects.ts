@@ -9,17 +9,59 @@ import { Project } from '@/types';
  */
 export const PROJECTS: Project[] = [
   {
+    slug: 'todo-list',
+    title: 'Todo List',
+    subtitle: 'Task Management Engine with Automated QA & Integration Testing Suite',
+    category: 'QA & API Testing',
+    featured: true,
+    status: 'Testing Suite',
+    statusColor: 'blue',
+    description:
+      'Clean RESTful task management service engineered to demonstrate rigorous backend testing, automated database migrations, and schema constraint verification.',
+    problemStatement:
+      'Many junior backend projects lack automated testing, leaving APIs prone to regressions, data corruption under edge cases, and unexpected 500 crashes.',
+    architectureDetails: [
+      'Python Flask REST API with structured blueprint routing',
+      'SQLite relational database with foreign key constraints and transactional integrity',
+      'Automated test suite covering unit, integration, and database rollback behaviors',
+      'Parametrized test cases verifying edge cases, invalid payloads, and HTTP status codes',
+    ],
+    keyFeatures: [
+      'Full CRUD REST API endpoints (GET, POST, PUT, DELETE /api/todos)',
+      'Automated test runner verifying 100% endpoint pass rate before deployment',
+      'Priority tags, completion states, and due date validation filters',
+      'Database isolation during testing using in-memory SQLite fixtures',
+    ],
+    techStack: [
+      'Python',
+      'Flask',
+      'SQLite',
+      'PyTest / Unit Testing',
+      'Postman',
+    ],
+    githubUrl: 'https://github.com/safith001/to-do-list',
+    mockupImage: '/images/projects/todo-mockup.png',
+    interviewDefenseNotes: {
+      architecturalChoice:
+        'Separated test fixtures into isolated in-memory databases (sqlite3.connect(":memory:")) to ensure unit tests run in milliseconds without dirtying production data.',
+      tradeoffConsidered:
+        'In-memory testing does not test concurrency locks of disk databases; mitigated with separate end-to-end file integration tests.',
+      failureHandling:
+        'All API routes wrap database transactions in try/except blocks with explicit db.rollback() to prevent partial state corruption on failure.',
+    },
+  },
+  {
     slug: 'peerconnect',
     title: 'PeerConnect',
     subtitle: 'University Peer Collaboration & Real-Time Campus Platform',
-    category: 'Full-Stack Web',
+    category: 'Development',
     featured: true,
     status: 'Live on Vercel',
     statusColor: 'emerald',
     description:
       'Full-stack campus collaboration platform connecting university students for peer mentoring, academic feeds, lecture slide sharing, and real-time private messaging. Originally developed with PHP Laravel as university Final Year Project (FYP), then re-architected in 2026 into modern Next.js/JavaScript & Firebase and deployed live on Vercel.',
     problemStatement:
-      'University students frequently struggle with fragmented communication across disconnected chat groups, unorganized lecture slide distribution, and lack of verified academic peer support.',
+      'University students frequently struggle with fragmented communication across disconnected chat groups, unorganized lecture slide distribution, and lack of dependable academic peer support.',
     architectureDetails: [
       'Next.js 16 App Router with hybrid Server & Client Component separation for instant initial loads',
       'Firebase Authentication enforcing university email domain validation and route guards',
@@ -57,7 +99,7 @@ export const PROJECTS: Project[] = [
     slug: 'daily-books',
     title: 'Daily Books',
     subtitle: 'Offline-First Tamil Islamic PDF Reader & Habit Tracker',
-    category: 'Mobile / Cross-Platform',
+    category: 'Development',
     featured: true,
     status: 'Play Store Bundle',
     statusColor: 'indigo',
@@ -100,7 +142,7 @@ export const PROJECTS: Project[] = [
     slug: 'medexpense',
     title: 'MedExpense',
     subtitle: 'MBBS Expense Tracker with Scheduled Cloud Sync & Gemini AI',
-    category: 'Mobile / Cross-Platform',
+    category: 'Development',
     featured: true,
     status: 'Production Ready',
     statusColor: 'amber',
@@ -140,52 +182,10 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    slug: 'todo-list',
-    title: 'Todo List',
-    subtitle: 'Task Management Engine with Automated QA & Integration Testing Suite',
-    category: 'QA & Backend',
-    featured: false,
-    status: 'Testing Suite',
-    statusColor: 'blue',
-    description:
-      'Clean RESTful task management service engineered to demonstrate rigorous backend testing, automated database migrations, and schema constraint verification.',
-    problemStatement:
-      'Many junior backend projects lack automated testing, leaving APIs prone to regressions, data corruption under edge cases, and unexpected 500 crashes.',
-    architectureDetails: [
-      'Python Flask REST API with structured blueprint routing',
-      'SQLite relational database with foreign key constraints and transactional integrity',
-      'Automated test suite covering unit, integration, and database rollback behaviors',
-      'Parametrized test cases verifying edge cases, invalid payloads, and HTTP status codes',
-    ],
-    keyFeatures: [
-      'Full CRUD REST API endpoints (GET, POST, PUT, DELETE /api/todos)',
-      'Automated test runner verifying 100% endpoint pass rate before deployment',
-      'Priority tags, completion states, and due date validation filters',
-      'Database isolation during testing using in-memory SQLite fixtures',
-    ],
-    techStack: [
-      'Python',
-      'Flask',
-      'SQLite',
-      'PyTest / Unit Testing',
-      'Postman',
-    ],
-    githubUrl: 'https://github.com/safith001/to-do-list',
-    mockupImage: '/images/projects/todo-mockup.png',
-    interviewDefenseNotes: {
-      architecturalChoice:
-        'Separated test fixtures into isolated in-memory databases (sqlite3.connect(":memory:")) to ensure unit tests run in milliseconds without dirtying production data.',
-      tradeoffConsidered:
-        'In-memory testing does not test concurrency locks of disk databases; mitigated with separate end-to-end file integration tests.',
-      failureHandling:
-        'All API routes wrap database transactions in try/except blocks with explicit db.rollback() to prevent partial state corruption on failure.',
-    },
-  },
-  {
     slug: 'flight-bot',
     title: 'Flight Bot',
     subtitle: 'AI-Powered Flight Search & Price Alert Automation Bot',
-    category: 'Automation & AI',
+    category: 'Development',
     featured: false,
     status: 'Active',
     statusColor: 'sky',

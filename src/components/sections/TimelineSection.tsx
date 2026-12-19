@@ -58,21 +58,21 @@ export function TimelineSection() {
       case 'Internship':
         return {
           icon: Briefcase,
-          label: 'Industrial Internship',
+          label: 'Internship experience',
           badgeClass: 'bg-amber-500/10 text-amber-500 border-amber-500/20',
           dotColor: 'bg-amber-400',
         };
       case 'Education':
         return {
           icon: GraduationCap,
-          label: 'Academic Foundation',
+          label: 'Education',
           badgeClass: 'bg-sky-500/10 text-sky-500 border-sky-500/20',
           dotColor: 'bg-sky-400',
         };
       case 'Project Milestone':
         return {
           icon: Rocket,
-          label: 'Engineering Milestone',
+          label: 'Project',
           badgeClass: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
           dotColor: 'bg-emerald-400',
         };
@@ -93,20 +93,20 @@ export function TimelineSection() {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--accent-primary)]/10 text-[var(--accent-primary)] border border-[var(--accent-primary)]/20 mb-3">
             <Briefcase className="w-3.5 h-3.5" />
-            <span>Proven Journey</span>
+            <span>Experience & Education</span>
           </div>
           <h2 className="text-3xl font-extrabold tracking-tight text-[var(--text-primary)]">
             Career & Academic Milestones
           </h2>
           <p className="text-sm text-[var(--text-muted)] mt-1 max-w-2xl">
-            A chronological timeline of hands-on engineering internships, academic qualifications, and real-world system deployments across Malaysia 🇲🇾 and Sri Lanka 🇱🇰.
+            Internships, education and projects across Malaysia 🇲🇾 and Sri Lanka 🇱🇰, starting with the Guildford QA internship.
           </p>
         </div>
 
         {/* Total Count Badge */}
         <div className="hidden md:flex items-center gap-2 px-4 py-2 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-card)] text-xs font-semibold text-[var(--text-muted)]">
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span>{TIMELINE.length} Verified Milestones</span>
+          <span>{TIMELINE.length} Milestones</span>
         </div>
       </div>
 
@@ -221,7 +221,7 @@ export function TimelineSection() {
                       className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--accent-primary)] hover:underline"
                     >
                       <FileDown className="w-3.5 h-3.5" />
-                      <span>View Verified Resume / Credential</span>
+                      <span>View Resume / Credential</span>
                     </a>
                   </div>
                 )}
