@@ -215,7 +215,7 @@ export function CertificationsSection() {
                       className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--accent-primary)] hover:underline"
                     >
                       <FileDown className="w-3.5 h-3.5" />
-                      <span>View Recommendation Letter / CV</span>
+                      <span>View Recommendation Letter</span>
                     </a>
                   </div>
                 )}

@@ -43,7 +43,7 @@ export const CERTIFICATIONS: Certification[] = [
       'CPMS HIL Test Bench',
       'Transit System Commissioning',
     ],
-    credentialFile: '/cv/Mohammed_Safith_CV.pdf',
+    credentialFile: '/letters/Guildford_Recommendation_Letter.pdf',
     badgeLabel: 'Executive Reference',
   },
   {
