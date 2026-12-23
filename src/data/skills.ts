@@ -169,6 +169,13 @@ export const SKILLS: SkillItem[] = [
     iconKey: 'postman',
   },
   {
+    name: 'Swagger',
+    category: 'Databases & Tools',
+    proficiencyLevel: 'Internship experience',
+    context: 'REST API documentation written during the Xgen Groups internship.',
+    iconKey: 'postman',
+  },
+  {
     name: 'VS Code',
     category: 'Databases & Tools',
     proficiencyLevel: 'Studied',

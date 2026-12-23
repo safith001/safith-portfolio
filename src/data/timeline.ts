@@ -27,6 +27,7 @@ export const TIMELINE: TimelineEntry[] = [
       'Managed end-to-end defect lifecycle: identified bugs, logged issue reports with video/screenshot evidence on PCS Vision tracker, collaborated with developers on fixes, and performed regression testing for client sign-off.',
       'Conducted High-Availability (HA) and redundancy failover testing on industrial ASL Vipedia broadcast server racks, verifying active-standby automatic switchover, alarm handling, and disaster recovery during simulated network outages.',
       'Assembled and maintained a Hardware-in-the-Loop (HIL) test bench for Car Park Management Systems (CPMS) integrating Raspberry Pi microcontrollers, relay modules, RFID/card reader terminals, and managed PoE switches over 4+ months of continuous stability testing.',
+      'Tested Car Park Management Systems (CPMS): entry and exit barriers, ticket and RFID card readers, number plate cameras (ANPR), payment machines, fee calculation, and the CPMS software, and supported on-site installation.',
       'Performed System Administration and user provisioning: configuring role-based access control (RBAC) and OS settings across distributed station workstations.',
       'Supported on-site field commissioning at live LRT3 station facilities adhering to PPE safety standards (hard hat, vest), performing hardware troubleshooting, cabling, and display controller normalization.',
     ],
@@ -52,7 +53,7 @@ export const TIMELINE: TimelineEntry[] = [
     location: 'Petaling Jaya, Selangor, Malaysia 🇲🇾',
     type: 'Education',
     highlights: [
-      'Achieved cumulative CGPA of 3.47 / 4.00 (High Distinction / Second Class Upper).',
+      'Achieved cumulative CGPA of 3.47 / 4.00 (Second Class Upper).',
       'Relevant coursework: Systems Analysis & Design, Database Systems, Computer Networks, Software Engineering, DevOps, Cloud Architecture, Artificial Intelligence, and Data Structures.',
       'Final Year Project: PeerConnect: campus collaboration platform originally built with PHP Laravel for FYP, then re-architected in 2026 into modern Next.js/JavaScript & Firebase and hosted on Vercel.',
     ],
@@ -65,10 +66,9 @@ export const TIMELINE: TimelineEntry[] = [
     location: 'Colombo, Sri Lanka 🇱🇰',
     type: 'Internship',
     highlights: [
-      'Developed web application features and relational database schemas using PHP Laravel framework and MySQL.',
-      'Implemented and standardized RESTful API endpoints ensuring consistent data integration between front-end and back-end services.',
-      'Created and maintained comprehensive REST API technical documentation for developer reference and cross-team collaboration.',
-      'Participated in Agile/Scrum workflows, sprint planning sessions, and peer code reviews.',
+      'Tested REST API endpoints using Postman.',
+      'Documented the APIs in Swagger for other developers to use.',
+      'Renamed older API endpoints to follow REST naming standards.',
     ],
   },
   {

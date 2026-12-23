@@ -4,7 +4,7 @@ import { Certification } from '@/types';
  * Static Data Store: Mohammed Safith's Certifications, Awards & Credentials
  *
  * Grounded in official physical certificates, government agency statements (ICTA, Dept of Exams),
- * university challenge certificates (DSA / MDEC), and executive director recommendations.
+ * and university challenge certificates (DSA / MDEC).
  */
 export const CERTIFICATIONS: Certification[] = [
   {
@@ -28,23 +28,6 @@ export const CERTIFICATIONS: Certification[] = [
       'Completed the intensive pre-competition technical workshop focusing on core Python data structures, algorithms, and computational problem-solving paradigms.',
     skillsAcquired: ['Python Fundamentals', 'Data Structures', 'Computational Problem Solving'],
     badgeLabel: 'Technical Workshop',
-  },
-  {
-    id: 'guildford-recommendation',
-    title: 'Industrial Project Engineering Recommendation Letter',
-    issuer: 'Guildford Integrated Systems Sdn. Bhd. (Director Jonathan Ross) 🇲🇾',
-    issueDate: 'August 2026',
-    category: 'Transit & QA Systems',
-    description:
-      'Official executive reference letter commending engineering contributions to the LRT3 Passenger Information System (PIDS), Car Park entry systems (CPMS), and multi-railway projects in the Klang Valley & Johor Bahru.',
-    skillsAcquired: [
-      'FAT / SAT Testing',
-      'ASL Vipedia Server Racks',
-      'CPMS HIL Test Bench',
-      'Transit System Commissioning',
-    ],
-    credentialFile: '/letters/Guildford_Recommendation_Letter.pdf',
-    badgeLabel: 'Executive Reference',
   },
   {
     id: 'mern-stack-webinar',

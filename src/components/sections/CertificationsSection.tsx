@@ -27,7 +27,6 @@ interface FilterTab {
 const FILTER_TABS: FilterTab[] = [
   { id: 'All', label: 'All Credentials', icon: Layers },
   { id: 'Coding & Algorithms', label: 'Coding & Algorithms', icon: Code2 },
-  { id: 'Transit & QA Systems', label: 'Transit & QA', icon: TrainTrack },
   { id: 'Web & Emerging Tech', label: 'Web & Tech', icon: Globe2 },
   { id: 'Leadership & Community', label: 'Leadership', icon: Users2 },
 ];
@@ -215,7 +214,7 @@ export function CertificationsSection() {
                       className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--accent-primary)] hover:underline"
                     >
                       <FileDown className="w-3.5 h-3.5" />
-                      <span>View Recommendation Letter</span>
+                      <span>View Credential</span>
                     </a>
                   </div>
                 )}
