@@ -23,10 +23,41 @@ const STOPS = [
 ];
 
 const PROJECTS = [
-  { name: 'PeerConnect', text: 'My final year project: a place for students to message, share slides and help each other. Next.js and Firebase.', href: 'https://peer-connect-node.vercel.app/', link: 'Open the live site' },
-  { name: 'Flight Bot', text: 'Tracks flight prices and sends a Telegram alert when one drops. Python.', href: 'https://github.com/safith001/flight-bot', link: 'See the code' },
-  { name: 'Daily Books', text: 'An offline reader for Tamil Islamic books on Android, with a reading streak.', href: 'https://github.com/safith001/-tamil-islamic-books', link: 'See the code' },
-  { name: 'MedExpense', text: 'An expense tracker that works offline and syncs to Google Sheets. Flutter and SQLite.', href: 'https://github.com/safith001/expense-tracker', link: 'See the code' },
+  {
+    name: 'To-Do List API, with automated tests',
+    text: 'A REST API in Python and Flask. A PyTest suite covers its endpoints, and I also checked them by hand in Postman.',
+    href: 'https://github.com/safith001/to-do-list',
+    link: 'See the code and tests',
+    rows: [['Create', 'POST'], ['Read', 'GET'], ['Update', 'PUT'], ['Delete', 'DELETE']],
+  },
+  {
+    name: 'PeerConnect',
+    text: 'My final year project: a place for students to message, share slides and help each other. Next.js and Firebase.',
+    href: 'https://peer-connect-node.vercel.app/',
+    link: 'Open the live site',
+    rows: [['Messages', 'Firestore'], ['Sign in', 'Firebase'], ['Slides', 'Cloudinary'], ['Hosting', 'Vercel']],
+  },
+  {
+    name: 'Flight Bot',
+    text: 'Tracks flight prices and sends a Telegram alert when one drops. Python.',
+    href: 'https://github.com/safith001/flight-bot',
+    link: 'See the code',
+    rows: [['Language', 'Python'], ['Prices', 'Scheduled'], ['Alerts', 'Telegram']],
+  },
+  {
+    name: 'Daily Books',
+    text: 'An offline reader for Tamil Islamic books on Android, with a reading streak.',
+    href: 'https://github.com/safith001/-tamil-islamic-books',
+    link: 'See the code',
+    rows: [['App', 'Flutter'], ['Backend', 'Node.js'], ['Reading', 'Offline']],
+  },
+  {
+    name: 'MedExpense',
+    text: 'An expense tracker that works offline and syncs to Google Sheets. Flutter and SQLite.',
+    href: 'https://github.com/safith001/expense-tracker',
+    link: 'See the code',
+    rows: [['App', 'Flutter'], ['Storage', 'SQLite'], ['Sync', 'Google Sheets']],
+  },
 ];
 
 function Stop({ last, children }: { last?: boolean; children: React.ReactNode }) {
@@ -94,24 +125,19 @@ export default function HomePage() {
 
         <section id="projects" className={`${s.wrap} ${s.section}`}>
           <h2 className={s.h2}>Projects</h2>
-          <div className={s.feature}>
-            <div className={s.featureText}>
-              <h3>To-Do List API, with automated tests</h3>
-              <p>A REST API in Python and Flask. A PyTest suite covers its endpoints, and I also checked them by hand in Postman.</p>
-              <a href="https://github.com/safith001/to-do-list" className={s.primary}>See the code and tests</a>
-            </div>
-            <ul className={s.methods}>
-              {[['Create', 'POST'], ['Read', 'GET'], ['Update', 'PUT'], ['Delete', 'DELETE']].map(([a, m]) => (
-                <li key={m}><span>{a}</span><span>{m}</span></li>
-              ))}
-            </ul>
-          </div>
-          <div className={s.list}>
+          <div className={s.features}>
             {PROJECTS.map((p) => (
-              <div key={p.name} className={s.item}>
-                <h3>{p.name}</h3>
-                <p>{p.text}</p>
-                <a href={p.href}>{p.link}</a>
+              <div key={p.name} className={s.feature}>
+                <div className={s.featureText}>
+                  <h3>{p.name}</h3>
+                  <p>{p.text}</p>
+                  <a href={p.href} className={s.primary}>{p.link}</a>
+                </div>
+                <ul className={s.methods}>
+                  {p.rows.map(([label, value]) => (
+                    <li key={label}><span>{label}</span><span>{value}</span></li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
