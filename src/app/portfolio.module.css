@@ -1,0 +1,62 @@
+.page{background:#fff;color:#14202b;font-family:Overpass,'Segoe UI',sans-serif;font-size:18px;line-height:1.55;overflow-wrap:break-word;min-height:100vh}
+.page h1,.page h2,.page h3,.page h4{font-family:inherit;margin:0}
+.page p{margin:0}
+.page a{color:#0b6b48;text-decoration:underline}
+.page a:focus-visible{outline:3px solid #ffc72c;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+.header{background:#14202b}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-top:14px;padding-bottom:14px}
+.page .brand,.page .nav a{color:#fff;text-decoration:none;padding:10px 0}
+.brand{font-weight:800;font-size:20px}
+.nav{display:flex;flex-wrap:wrap;gap:0 22px;font-size:16px;font-weight:600}
+.hero{background:#eef3f1}
+.heroIn{display:flex;flex-wrap:wrap;align-items:center;gap:36px 64px;padding-top:56px;padding-bottom:60px}
+.heroText{flex:999 1 480px;min-width:0}
+.page .h1{font-size:clamp(38px,5vw,60px);line-height:1.06;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+.page .lead{margin-top:20px;font-size:20px;max-width:56ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.page .primary,.page .secondary,.page .ghost{font-weight:700;border-radius:6px;text-decoration:none;display:inline-block}
+.page .primary{background:#ffc72c;color:#14202b;padding:13px 24px}
+.page .secondary{background:#fff;color:#14202b;border:2px solid #14202b;padding:11px 22px}
+.page .ghost{color:#fff;border:2px solid #fff;padding:11px 20px}
+.page .note{margin-top:22px;font-size:16px;color:#3f4e5a}
+.photo{flex:0 1 260px;width:260px;max-width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;height:auto}
+.section{padding-top:48px;padding-bottom:48px;scroll-margin-top:16px}
+.page .h2{font-size:36px;line-height:1.15;font-weight:800;letter-spacing:-.01em;margin-bottom:28px}
+.stop{display:flex;gap:22px}
+.rail{flex:0 0 24px;display:flex;flex-direction:column;align-items:center}
+.dot{width:24px;height:24px;box-sizing:border-box;border:6px solid #0b6b48;border-radius:50%;background:#fff;margin-top:4px}
+.line{flex:1;width:6px;background:#0b6b48}
+.stopBody{flex:1;min-width:0;padding-bottom:40px}
+.page .h3{font-size:24px;line-height:1.25;font-weight:800}
+.page .where{margin:4px 0 12px;color:#3f4e5a}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;margin-top:20px}
+.card{background:#eef3f1;border-radius:6px;padding:20px 22px;font-size:17px}
+.page .card h4{font-size:19px;font-weight:700;margin-bottom:6px}
+.feature{background:#14202b;color:#fff;border-radius:6px;padding:32px;display:flex;flex-wrap:wrap;gap:28px 56px;align-items:center}
+.featureText{flex:999 1 280px;min-width:0}
+.page .featureText h3{font-size:28px;line-height:1.2;font-weight:800;margin-bottom:10px}
+.page .featureText p{margin-bottom:20px;max-width:58ch}
+.methods{flex:1 1 200px;list-style:none;margin:0;padding:0;font-weight:600}
+.methods li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #4a5a68}
+.methods li span+span{color:#ffc72c}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px;margin-top:20px}
+.item{padding:20px 0;border-bottom:1px solid #c9d3d0;font-size:17px}
+.page .item h3{font-size:21px;font-weight:700;margin-bottom:4px}
+.page .item a{display:inline-block;padding:8px 0;font-weight:700}
+.skills{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:28px 48px}
+.skills dt{font-weight:800;font-size:20px;margin-bottom:4px}
+.skills dd{margin:0}
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px}
+.certs li{padding:14px 0;border-bottom:1px solid #c9d3d0;font-size:17px}
+.certs strong{display:block}
+.certs span{color:#3f4e5a;font-size:16px}
+.contact{background:#0b6b48;color:#fff;scroll-margin-top:16px}
+.contactIn{display:flex;flex-wrap:wrap;gap:28px 64px;align-items:center;justify-content:space-between;padding-top:60px;padding-bottom:60px}
+.contactText{flex:1 1 320px;min-width:0}
+.page .contactText h2{margin-bottom:10px}
+.page .contactText p{font-size:19px;max-width:48ch}
+.contactIn .actions{margin-top:0}
+.foot{background:#14202b;color:#c9d3d0;font-size:15px}
+.footIn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:18px;padding-bottom:18px}
+.page .foot a{color:#fff}
